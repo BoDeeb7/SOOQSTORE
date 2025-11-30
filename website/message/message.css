@@ -1,0 +1,104 @@
+body {
+    background: whitesmoke;
+}
+
+.icon1 {
+    color: #fff;
+    opacity: 10;
+    word-spacing: 250px;
+    font-size: 77px;
+    padding-top: 250px;
+    padding-left: 300px;
+    animation: icon1 150s,
+    ease-in-out infinite alternate;
+}
+
+@keyframes icon1{
+       0% {
+           text-shadow: 0 0 20px #f80216,
+           0 0 30px #eb04f3, 0 0 40px #f38b03;
+       }
+       5% {
+           text-shadow: 0 0 20px #0cd32d,
+           0 0 30px #21b39a, 0 0 40px #ee054b;
+       }
+       10% {
+           text-shadow: 0 0 20px #06641a,
+           0 0 30px #03633e, 0 0 40px #1f8d09;
+       }
+       15% {
+           text-shadow: 0 0 20px #4d1803,
+           0 0 30px #024e42, 0 0 40px #25d366;
+       }
+       20% {
+           text-shadow: 0 0 20px #575506,
+           0 0 30px #f74904, 0 0 40px #e44776;
+       }
+       25% {
+           text-shadow: 0 0 20px #0cd32d,
+           0 0 30px #21b39a, 0 0 40px #ee054b;
+       }
+       30% {
+           text-shadow: 0 0 20px #961f82,
+           0 0 30px #f50af5, 0 0 40px #960833;
+       }
+       35% {
+           text-shadow: 0 0 20px #06641a,
+           0 0 30px #03633e, 0 0 40px #1f8d09;
+       }
+       40% {
+           text-shadow: 0 0 10px #ddd013,
+           0 0 20px #ff1177, 0 0 30px #b99bf1;
+       }
+       45% {
+           text-shadow: 0 0 20px #1877f2,
+           0 0 30px #ff1177, 0 0 40px #25d366;
+       }
+       50% {
+           text-shadow: 0 0 20px #e73c1e,
+           0 0 30px #32a323, 0 0 40px #550330;
+       }
+       55% {
+           text-shadow: 0 0 20px #420452,
+           0 0 30px #8a0840, 0 0 40px #400385;
+       }
+       60% {
+           text-shadow: 0 0 10px #a89e0a,
+           0 0 20px #f8e008, 0 0 30px #5803f5;
+       }
+       65% {
+           text-shadow: 0 0 10px #ddd013,
+           0 0 20px #ff1177, 0 0 30px #b99bf1;
+       }
+       70% {
+           text-shadow: 0 0 10px #492904,
+           0 0 20px #a35e03, 0 0 30px #d67c05;
+       }
+       75% {
+           text-shadow: 0 0 20px #3a033a,
+           0 0 30px #e7d804, 0 0 40px #025e24;
+       }
+       80% {
+           text-shadow: 0 0 10px #05f005,
+           0 0 20px #04ad1a, 0 0 30px #025725;
+       }
+       85% {
+           text-shadow: 0 0 20px #031f44,
+           0 0 30px #023a15, 0 0 40px #683e07;
+       }
+       90% {
+           text-shadow: 0 0 10px #750145,
+           0 0 20px #f10606, 0 0 30px #2c022e;
+       }
+       95% {
+           text-shadow: 0 0 20px #420452,
+           0 0 30px #8a0840, 0 0 40px #400385;
+       }
+       100% {
+           text-shadow: 0 0 10px #ddd013,
+           0 0 20px #ff1177, 0 0 30px #b99bf1;
+       }
+}
+a {
+    color: #fff;
+}
